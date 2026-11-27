@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CortexLab — Evidence-Based Reaction &amp; Attention Training</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark"></div>
+      <div>
+        <h1>CortexLab</h1>
+        <span class="brand-sub">Clinical Cognitive Training</span>
+      </div>
+    </div>
+    <nav id="nav">
+      <button class="nav-item active" data-view="today">
+        <span class="nav-ico">◎</span> Today's Protocol
+      </button>
+      <button class="nav-item" data-view="tasks">
+        <span class="nav-ico">⊞</span> Training Tasks
+      </button>
+      <button class="nav-item" data-view="progress">
+        <span class="nav-ico">▲</span> Progress
+      </button>
+      <button class="nav-item" data-view="science">
+        <span class="nav-ico">§</span> Science
+      </button>
+      <button class="nav-item" data-view="settings">
+        <span class="nav-ico">⚙</span> Data &amp; Settings
+      </button>
+    </nav>
+    <div id="mode-switch">
+      <span class="mode-label">Training Emphasis</span>
+      <div class="mode-buttons" id="modeButtons">
+        <button data-mode="reaction">Reaction</button>
+        <button data-mode="balanced" class="active">Balanced</button>
+        <button data-mode="focus">Focus</button>
+      </div>
+    </div>
+    <div id="dbStatus" class="db-status">
+      <span class="dot" id="dbDot"></span><span id="dbText">DB initializing…</span>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section id="view-today" class="view"></section>
+    <section id="view-tasks" class="view hidden"></section>
+    <section id="view-progress" class="view hidden"></section>
+    <section id="view-science" class="view hidden"></section>
+    <section id="view-settings" class="view hidden"></section>
+  </main>
+
+  <!-- Full-screen training / assessment overlay -->
+  <div id="stage" class="hidden">
+    <div id="stageHead">
+      <span id="stageTitle"></span>
+      <span id="stageStep"></span>
+      <button id="stageFull" title="Toggle fullscreen">⛶ Fullscreen</button>
+      <button id="stageQuit" title="End early">✕ Quit</button>
+    </div>
+    <div id="stageBody"></div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="hidden"><div id="modalCard"></div></div>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="vendor/sql-wasm-data.js"></script>
+<script src="vendor/sql-wasm.js"></script>
+<script src="js/store.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/tasks/common.js"></script>
+<script src="js/tasks/pvt.js"></script>
+<script src="js/tasks/choice_rt.js"></script>
+<script src="js/tasks/ufov.js"></script>
+<script src="js/tasks/periphery.js"></script>
+<script src="js/tasks/mot.js"></script>
+<script src="js/tasks/gonogo.js"></script>
+<script src="js/tasks/nback.js"></script>
+<script src="js/tasks/sign_check.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
